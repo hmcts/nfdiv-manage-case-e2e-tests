@@ -14,7 +14,7 @@ test.use({
   storageState: config.users.caseworker.sessionFile,
 });
 
-test.describe("Caseworker general email tests", (): void => {
+test.describe("Caseworker general email tests, @nightly", (): void => {
   test.beforeEach(async ({ page }) => {
     const userCase = (await createSolicitorTestCase(solicitorCreateCase));
     await setUsersCaseToState(userCase.id, State.Holding);
