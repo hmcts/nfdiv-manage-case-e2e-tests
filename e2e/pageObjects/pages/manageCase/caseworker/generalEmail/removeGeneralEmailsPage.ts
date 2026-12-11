@@ -1,5 +1,6 @@
 import { Page, type Locator } from "@playwright/test";
 import { BaseJourneyPage } from "../../../common/baseJourneyPage";
+import {CommonContent} from "../../../../../common/commonContent.ts";
 
 export class RemoveGeneralEmailsPage extends BaseJourneyPage {
   private readonly removeEmailButton: Locator;
@@ -16,7 +17,7 @@ export class RemoveGeneralEmailsPage extends BaseJourneyPage {
       exact: true,
     });
     this.submitButton = page.getByRole("button", {
-      name: "Submit",
+      name: CommonContent.saveAndContinue,
       exact: true,
     });
   }

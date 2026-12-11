@@ -23,6 +23,6 @@ export class AddNotePage extends BaseJourneyPage {
 
   private async fillInFields(): Promise<void> {
     await this.noteInput.fill("dummy case note");
-    await this.clickButton(CommonContent.submitButton);
+    await this.clickButton(CommonContent.saveAndContinue);
   }
 }
